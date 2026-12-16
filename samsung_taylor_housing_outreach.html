@@ -3,173 +3,82 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Housing Outreach Strategy — Samsung Taylor, TX | Kristian Oubre</title>
+<title>Samsung Taylor Housing Outreach — Client Proposal</title>
 <style>
-  :root {
-    --ink: #1a1a2e;
-    --navy: #0f3460;
-    --accent: #e94560;
-    --gold: #c9a227;
-    --paper: #faf8f4;
-    --muted: #6b6b7b;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: Georgia, 'Times New Roman', serif; background:#e8e6e1; color:var(--ink); line-height:1.6; }
-  .wrap { max-width:920px; margin:0 auto; padding:40px 24px 80px; }
-  h1 { font-size:2.4rem; color:var(--navy); letter-spacing:-1px; margin-bottom:4px; }
-  .sub { color:var(--muted); font-size:1.05rem; margin-bottom:40px; font-style:italic; }
-  h2 { font-size:1.5rem; color:var(--navy); border-bottom:3px solid var(--accent); padding-bottom:6px; margin:48px 0 18px; }
-  h3 { color:var(--navy); margin:22px 0 8px; font-size:1.15rem; }
-  p, li { font-size:1.02rem; margin-bottom:10px; }
-  ul { margin:0 0 16px 22px; }
-  .summary-box { background:var(--navy); color:#fff; padding:28px 32px; border-radius:8px; margin-bottom:36px; }
-  .summary-box p { color:#e8e8f0; margin-bottom:10px; }
-  .summary-box strong { color:#fff; }
-  .strat { background:var(--paper); border:1px solid #d9d6cf; border-radius:8px; padding:24px 28px; margin-bottom:24px; }
-  .strat h3 { margin-top:0; color:var(--accent); }
-  .tag { display:inline-block; background:var(--gold); color:#fff; font-size:0.75rem; font-weight:bold; padding:3px 10px; border-radius:12px; letter-spacing:1px; text-transform:uppercase; margin-bottom:10px; }
-  .mockup-label { font-family: Arial, Helvetica, sans-serif; font-size:0.8rem; text-transform:uppercase; letter-spacing:2px; color:var(--muted); margin:36px 0 10px; }
-  .flyer { background:#fff; border:2px dashed #bbb; border-radius:6px; padding:36px 32px; margin-bottom:28px; font-family: Arial, Helvetica, sans-serif; }
-  .flyer.supervisor { border-color:var(--navy); }
-  .flyer h4 { font-size:1.6rem; color:var(--navy); margin-bottom:4px; }
-  .flyer .tagline { color:var(--accent); font-weight:bold; font-size:1.05rem; margin-bottom:18px; }
-  .flyer .details { display:grid; grid-template-columns:1fr 1fr; gap:8px 24px; margin:16px 0; font-size:0.95rem; }
-  .flyer .details div { border-bottom:1px solid #eee; padding-bottom:6px; }
-  .flyer .details span { color:var(--muted); font-size:0.8rem; display:block; }
-  .flyer .cta { background:var(--accent); color:#fff; text-align:center; padding:14px; border-radius:6px; font-weight:bold; font-size:1.1rem; margin-top:18px; letter-spacing:0.5px; }
-  .flyer .note { font-size:0.85rem; color:var(--muted); margin-top:14px; font-style:italic; }
-  .flyer .handwritten { font-family: 'Comic Sans MS', cursive; color:var(--navy); border-left:3px solid var(--gold); padding-left:14px; margin-top:16px; }
-  .billboard { background:linear-gradient(135deg, var(--navy) 0%, #1a4a8a 100%); color:#fff; border-radius:8px; padding:60px 40px; text-align:center; margin-bottom:28px; position:relative; overflow:hidden; }
-  .billboard::before { content:''; position:absolute; top:-40px; right:-40px; width:180px; height:180px; border:20px solid rgba(233,69,96,0.25); border-radius:50%; }
-  .billboard h4 { font-size:2.8rem; line-height:1.1; margin-bottom:12px; letter-spacing:-1px; }
-  .billboard .big { font-size:1.4rem; color:var(--gold); font-weight:bold; margin-bottom:20px; }
-  .billboard .subline { font-size:1.15rem; opacity:0.9; max-width:560px; margin:0 auto 24px; }
-  .billboard .phone { background:var(--accent); display:inline-block; padding:12px 32px; border-radius:6px; font-weight:bold; font-size:1.2rem; }
-  .online-flyer { background:#fff; border-radius:10px; box-shadow:0 4px 20px rgba(0,0,0,0.12); overflow:hidden; margin-bottom:28px; font-family: Arial, Helvetica, sans-serif; }
-  .online-flyer .hero { background:linear-gradient(90deg, var(--navy), #1a4a8a); color:#fff; padding:32px 28px; }
-  .online-flyer .hero h4 { font-size:1.8rem; margin-bottom:6px; }
-  .online-flyer .hero p { opacity:0.85; font-size:0.95rem; }
-  .online-flyer .body { padding:24px 28px; }
-  .online-flyer .perks { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0; }
-  .online-flyer .perk { background:#f4f6fa; border-radius:6px; padding:12px 14px; font-size:0.92rem; }
-  .online-flyer .perk b { color:var(--navy); display:block; margin-bottom:2px; }
-  .online-flyer .btn { background:var(--accent); color:#fff; display:block; text-align:center; padding:14px; border-radius:6px; font-weight:bold; text-decoration:none; margin-top:8px; }
-  .steps { counter-reset:step; list-style:none; margin-left:0; }
-  .steps li { counter-increment:step; position:relative; padding-left:44px; margin-bottom:14px; }
-  .steps li::before { content:counter(step); position:absolute; left:0; top:0; background:var(--accent); color:#fff; width:28px; height:28px; border-radius:50%; text-align:center; line-height:28px; font-weight:bold; font-size:0.9rem; }
-  .footer { margin-top:60px; padding-top:20px; border-top:1px solid #ccc; color:var(--muted); font-size:0.85rem; font-style:italic; }
-  @media print { body { background:#fff; } .wrap { padding:0; } }
+  body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 24px; color: #222; line-height: 1.55; }
+  h1 { color: #0f3460; font-size: 2rem; margin-bottom: 4px; }
+  .meta { color: #777; font-size: 0.95rem; margin-bottom: 32px; }
+  h2 { color: #0f3460; border-bottom: 2px solid #e94560; padding-bottom: 4px; margin-top: 40px; }
+  h3 { color: #0f3460; margin-bottom: 6px; }
+  .exec { background: #0f3460; color: #fff; padding: 24px 28px; border-radius: 6px; margin-bottom: 32px; }
+  .exec p { color: #e8e8f0; margin-bottom: 10px; }
+  .exec strong { color: #fff; }
+  ol.strat li { margin-bottom: 18px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 0.95rem; }
+  th, td { border: 1px solid #ccc; padding: 10px 12px; text-align: left; }
+  th { background: #0f3460; color: #fff; }
+  tr:nth-child(even) { background: #f4f6fa; }
+  .cta { background: #e94560; color: #fff; display: inline-block; padding: 12px 24px; border-radius: 5px; font-weight: bold; text-decoration: none; margin-top: 12px; }
+  .footer { margin-top: 48px; color: #888; font-size: 0.85rem; border-top: 1px solid #ccc; padding-top: 16px; }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<h1>Housing Outreach Strategy</h1>
-<p class="sub">Samsung Taylor Semiconductor Campus &mdash; December 2026 &mdash; Prepared by Kristian Oubre</p>
+<h1>Housing Outreach Proposal</h1>
+<p class="meta">Samsung Taylor Semiconductor Campus &mdash; Prepared December 2026 &mdash; Confidential</p>
 
-<div class="summary-box">
-  <p><strong>The opportunity:</strong> Samsung's Taylor fab is in trial operation with ~1,500 people on site. Mass production of 2nm chips starts in 2027. Today Samsung announced $75B for three more fabs &mdash; $133B total Texas investment. Workforce is their #1 stated constraint, and housing is the friction every relocating hire hits first.</p>
-  <p><strong>The approach:</strong> Three channels &mdash; a supervisor/HR drop-off package, presence in the communities where relocating workers already gather, and direct one-on-one conversations. Across all three, the rule is the same: you are not selling an apartment. You are removing a relocation headache.</p>
+<div class="exec">
+<p><strong>Objective:</strong> Fill rental units near the Samsung Taylor fab by reaching relocating employees and the supervisors who field their housing questions — before they settle for housing 30+ minutes away.</p>
+<p><strong>Why now:</strong> The Taylor campus is in trial operation with roughly 1,500 workers on site. Mass production begins in 2027. Samsung announced a $75 billion expansion for three additional fabs on December 16, 2026 — bringing total Texas investment to $133 billion. Workforce is the company's stated bottleneck, and housing is the first friction every out-of-state hire encounters.</p>
+<p><strong>The positioning:</strong> We are not selling apartments. We are removing a relocation headache for employees and giving supervisors a ready-made answer to a question they get daily.</p>
 </div>
 
 <h2>Top Three Strategies</h2>
-
-<div class="strat">
-  <span class="tag">Strategy 1</span>
-  <h3>The Supervisor / HR Drop-Off Package</h3>
-  <p><strong>One-line pitch:</strong> "You help me fill units, I take relocation headaches off your plate."</p>
-  <p>Supervisors and HR field housing questions from new hires constantly. A landlord who shows up with something useful &mdash; not a cold pitch &mdash; stands out. Most people who approach them are selling something. You are offering a solution to a problem they already have.</p>
-  <p><strong>In the box:</strong> one-page flyer (address, rent range, 5&ndash;15 min commute from gate, pet policy, direct number), a coffee gift card, a printed map of lunch spots near the plant, a fridge magnet, and a short handwritten welcome card.</p>
-  <p><strong>Rules:</strong> No meeting request. Drop it, follow up once by email. Target relocating hires specifically &mdash; Samsung has ~600 veterans on site and recruits heavily from outside Texas. Those are the people scrambling for housing right now.</p>
-  <p><strong>Why it works for them:</strong> It makes the supervisor look good. They hand a new hire a folder instead of saying "I don't know, check Facebook."</p>
-</div>
-
-<div class="strat">
-  <span class="tag">Strategy 2</span>
-  <h3>Infiltrate the Communities Where They Already Gather</h3>
-  <p><strong>1. Facebook &mdash; "Rooms For Rent &ndash; Samsung Plant Workers in Taylor"</strong> (public, thousands of members). Highest-signal channel. Members post start dates, ask for rooms in the $600&ndash;$850 range, trade commute intel on FM 973 in real time. Pre-qualified: committed to relocating, budget-aware, actively searching.</p>
-  <p><strong>2. Reddit &mdash; r/SamsungAustin and r/TaylorTX.</strong> Lower volume, higher intent. Questions about where to live, real commute times, school quality.</p>
-  <p><strong>3. LinkedIn &mdash; Samsung Austin Semiconductor employees</strong> posting publicly about relocating. Samsung Electronics America is shifting HQ to Texas with relocation packages for a majority of affected staff &mdash; a fresh inbound wave.</p>
-  <p><strong>The play is not a rental listing.</strong> A listing gets scrolled past. Answer the questions they are already asking &mdash; traffic, schools, where to eat &mdash; and be visibly the person who knows the area. Your unit becomes the natural next message.</p>
-  <p><strong>Tone rules:</strong> No marketing language. Speak like a neighbor who happens to own rentals. Answer the question asked. One soft availability mention per thread, max.</p>
-</div>
-
-<div class="strat">
-  <span class="tag">Strategy 3</span>
-  <h3>The Direct Conversation</h3>
-  <p>When you meet a Samsung employee in person &mdash; coffee shop near the plant, hardware store, lunch spot &mdash; the conversation has one job: make them feel seen, then get out of the way.</p>
-  <p><strong>Opening question:</strong> "How's the housing hunt treating you?" Then stop talking. If they vent about prices or ghosting landlords: "I own a few places five minutes from the gate. No application fees. I'll hold one for you while you look."</p>
-  <p>You are not a landlord in that moment. You are the person who solved the problem they were about to spend a weekend on. No square footage, no amenity lists, no commitment ask. The goal is to be the name they remember when the search gets hard.</p>
-</div>
-
-<h2>Facebook Groups & Online Communities</h2>
-<p class="mockup-label">Where relocating Samsung Taylor workers actually post. Join, lurk, answer questions first.</p>
+<ol class="strat">
+<li><h3>Supervisor / HR Drop-Off Package</h3>
+A physical box delivered to plant supervisors and HR. Contents: one-page flyer (address, rent range, commute time from gate, pet policy, direct contact), coffee gift card, printed lunch-spot map, fridge magnet, handwritten welcome card. Pitch in one sentence: "You help me fill units, I take relocation headaches off your plate." No meeting request — drop it, follow up once by email. Target relocating hires specifically; Samsung has approximately 600 veterans on site and recruits heavily from outside Texas.</li>
+<li><h3>Community Presence Where Workers Already Gather</h3>
+Three channels, ranked by signal quality:
 <ul>
-  <li><strong>Rooms For Rent &ndash; Samsung Plant Workers in Taylor</strong> &mdash; public Facebook group, thousands of members. Highest-signal channel. Start dates, room requests ($600&ndash;$850 range), FM 973 traffic complaints, roommate matching in real time.</li>
-  <li><strong>r/SamsungAustin</strong> (Reddit) &mdash; lower volume, higher intent. Where-to-live threads, commute reality checks, school questions.</li>
-  <li><strong>r/TaylorTX</strong> (Reddit) &mdash; local-first discussion. Newcomers asking about the town itself.</li>
-  <li><strong>LinkedIn &mdash; Samsung Austin Semiconductor</strong> &mdash; employees posting publicly about relocating to Texas. Samsung Electronics America HQ shift to Texas means a fresh wave of relocation-package hires.</li>
-  <li><strong>Taylor Economic Development Corporation</strong> &mdash; not a social group, but the official channel for employer and workforce contacts. Useful for identifying supervisors and HR staff for the drop-off.</li>
+<li><strong>Facebook — "Rooms For Rent – Samsung Plant Workers in Taylor"</strong> (public, thousands of members): start dates, room requests in the $600–$850 range, real-time FM 973 commute complaints. Pre-qualified renters.</li>
+<li><strong>Reddit — r/SamsungAustin and r/TaylorTX:</strong> lower volume, higher intent. Where-to-live and school threads.</li>
+<li><strong>LinkedIn — Samsung Austin Semiconductor employees</strong> posting publicly about relocating; the Samsung Electronics America HQ shift to Texas is generating a fresh wave of relocation-package hires.</li>
 </ul>
+The play is not a listing. Answer the questions they are already asking — traffic, schools, where to eat — and be visibly the local expert. One soft availability mention per thread, maximum.</li>
+<li><h3>Direct Conversation</h3>
+At coffee shops, hardware stores, and lunch spots near the plant: open with "How's the housing hunt treating you?" and stop talking. If they vent: "I own a few places five minutes from the gate. No application fees. I'll hold one for you while you look." The goal is to be the name they remember when the search gets hard — not to close on the spot.</li>
+</ol>
 
-<h2>Mockup 1 &mdash; Supervisor Drop-Off Flyer</h2>
-<p class="mockup-label">Print this on letterhead. One page. Handwritten note on the back.</p>
-<div class="flyer supervisor">
-  <h4>Taylor Rentals &mdash; 5 Minutes From the Gate</h4>
-  <div class="tagline">A housing resource for Samsung Taylor new hires</div>
-  <div class="details">
-    <div>2BR / 1BA House<span>1420 Old McDade Rd, Taylor</span></div>
-    <div>Rent<span>$1,450/mo &mdash; no app fee</span></div>
-    <div>Commute to Fab 1<span>6 minutes via FM 973</span></div>
-    <div>Pet Policy<span>Dogs welcome, case-by-case</span></div>
-    <div>Move-In<span>Flexible &mdash; aligned to your start date</span></div>
-    <div>Contact<span>Kristian &mdash; text or call anytime</span></div>
-  </div>
-  <div class="cta">TEXT "TAYLOR" TO [PHONE NUMBER]</div>
-  <div class="handwritten">"Welcome to Taylor. Happy to hold this one while you look around. &mdash; K."</div>
-  <div class="note">Attach: coffee gift card &middot; lunch-spot map &middot; fridge magnet with the same number.</div>
-</div>
+<h2>Community Channels at a Glance</h2>
+<table>
+<tr><th>Channel</th><th>Type</th><th>Signal Quality</th><th>Use</th></tr>
+<tr><td>Rooms For Rent – Samsung Plant Workers in Taylor</td><td>Facebook (public)</td><td>Highest</td><td>Answer questions, soft-mention availability</td></tr>
+<tr><td>r/SamsungAustin</td><td>Reddit</td><td>High intent</td><td>Where-to-live and commute threads</td></tr>
+<tr><td>r/TaylorTX</td><td>Reddit</td><td>Local-first</td><td>Newcomer questions about the town</td></tr>
+<tr><td>LinkedIn – Samsung Austin Semiconductor</td><td>Professional network</td><td>Inbound relocators</td><td>HQ-shift relocation wave</td></tr>
+<tr><td>Taylor Economic Development Corporation</td><td>Official channel</td><td>Contact source</td><td>Identify supervisors and HR for drop-off</td></tr>
+</table>
 
-<h2>Mockup 2 &mdash; Online Flyer for Employees</h2>
-<p class="mockup-label">Share in the Facebook group, Reddit threads, and as a LinkedIn post. Speaks like a neighbor, not a broker.</p>
-<div class="online-flyer">
-  <div class="hero">
-    <h4>Renting in Taylor? Skip the 30-minute search.</h4>
-    <p>I own a few houses 5&ndash;10 minutes from the Samsung gate. No application fees. Move-in timed to your start date.</p>
-  </div>
-  <div class="body">
-    <div class="perks">
-      <div class="perk"><b>Commute</b>Under 10 minutes on FM 973, even at shift change</div>
-      <div class="perk"><b>Cost</b>$1,350&ndash;$1,650/mo. No app fee, no broker.</div>
-      <div class="perk"><b>Pets</b>Dogs welcome. I get it &mdash; you're relocating.</div>
-      <div class="perk"><b>Timing</b>Start date is your move-in date. Not the other way around.</div>
-    </div>
-    <p style="font-size:0.92rem; color:#555;">Fair warning: Taylor inventory is tight and the good ones go in days, not weeks. If you want a look before you commit to something farther out, send me a message with your start date and I'll tell you what's actually available that week.</p>
-    <a class="btn" href="#">Message me &mdash; I usually reply within the hour</a>
-  </div>
-</div>
+<h2>Sample Supervisor Flyer (One Page)</h2>
+<p>Header: "Taylor Rentals — 5 Minutes From the Gate." Subhead: "A housing resource for Samsung Taylor new hires." Detail rows: unit type and address; rent and no-app-fee note; commute time via FM 973; pet policy; move-in flexibility aligned to start date; direct contact line. Footer CTA: "Text TAYLOR to [phone number]." Handwritten note on the reverse: "Welcome to Taylor. Happy to hold this one while you look around." Attachments: coffee gift card, lunch-spot map, fridge magnet.</p>
 
-<h2>Mockup 3 &mdash; Taylor Billboard Concept</h2>
-<p class="mockup-label">Highway 79 or Main Street corridor. Big type, one promise, one action.</p>
-<div class="billboard">
-  <h4>NEW TO TAYLOR?<br>LIVE 6 MINUTES<br>FROM THE FAB.</h4>
-  <div class="big">NO APPLICATION FEE &middot; PETS OK &middot; MOVE-IN WHEN YOU START</div>
-  <div class="subline">Houses from $1,350/mo near Samsung's Taylor campus. Text TAYLOR to see what's open this week.</div>
-  <div class="phone">TEXT TAYLOR TO [PHONE NUMBER]</div>
-</div>
+<h2>Sample Online Flyer (Social / Community Post)</h2>
+<p>Headline: "Renting in Taylor? Skip the 30-minute search." Body: houses 5–10 minutes from the Samsung gate, no application fees, move-in timed to start date. Four perk tiles: commute under 10 minutes at shift change; $1,350–$1,650/mo with no broker; dogs welcome; start date is the move-in date. Closing line: inventory is tight and good units go in days — message with your start date for what's actually available that week. Tone: neighbor, not broker. No marketing language.</p>
 
-<h2>Immediate Next Steps</h2>
-<ol class="steps">
-  <li>Build the one-page flyer and the physical drop-off box this week.</li>
-  <li>Join the Facebook group and answer three housing questions before posting anything about your units.</li>
-  <li>Identify two or three supervisors or HR contacts at the Taylor campus &mdash; via LinkedIn or the Taylor Economic Development Corporation &mdash; and schedule the drop-off.</li>
-  <li>Track which channel produces the first inquiry. That tells you where to double down.</li>
+<h2>Billboard Concept (Highway 79 / Main Street)</h2>
+<p>Large type: "NEW TO TAYLOR? LIVE 6 MINUTES FROM THE FAB." Gold subline: "NO APPLICATION FEE · PETS OK · MOVE-IN WHEN YOU START." Body: houses from $1,350/mo near the Samsung Taylor campus. Action: "TEXT TAYLOR TO [PHONE NUMBER]."</p>
+
+<h2>Recommended First Steps</h2>
+<ol>
+<li>Assemble the one-page flyer and physical drop-off box within the week.</li>
+<li>Join the Facebook group and answer three housing questions before posting any unit information.</li>
+<li>Identify two or three supervisors or HR contacts at the Taylor campus via LinkedIn or the Taylor Economic Development Corporation, and schedule the drop-off.</li>
+<li>Track which channel produces the first inquiry — that channel gets doubled down on.</li>
 </ol>
 
 <div class="footer">
-  Figures: Samsung Taylor campus ~1,500 employees (end of 2026), targeting 2,000&ndash;3,000 at full ramp. $75B expansion announced Dec 16, 2026. Fab 1 mass production targeted 2027. Fab 2 construction began Nov 2026, production ~2030. Prepared December 2026.
+Sources: Samsung Taylor campus approximately 1,500 employees at end of 2026, targeting 2,000–3,000 at full ramp. $75 billion expansion announced December 16, 2026. Fab 1 mass production targeted 2027; Fab 2 construction began November 2026 with production targeted approximately 2030. All figures as of December 2026.
 </div>
 
-</div>
 </body>
 </html>
